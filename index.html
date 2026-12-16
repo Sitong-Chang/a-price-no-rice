@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Price, No Rice · The Days That Remain</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<header>
+ <a class="brand" href="#top">The Days That Remain</a>
+ <nav><a href="#price">Essay</a><a href="#ledger">Rice ledger</a><a href="#orders">Requisition</a><a href="#passage">Map</a><a href="#measure">In hand</a><a href="#sources">Sources</a></nav>
+ <button id="language" lang="zh">中文</button>
+ <div id="progress"></div>
+</header>
+<main id="top">
+ <section class="hero">
+  <div class="intro">
+   <div class="meta">Zhouzhuang &nbsp; / &nbsp; 1937–1945</div>
+   <h1>A Price,<br><i>No Rice</i></h1>
+   <div class="chinese" lang="zh">有价无货</div>
+   <p>What did a price mean when a person with money could no longer buy rice?</p>
+   <a class="go" href="#price">Read the essay <span>↓</span></a>
+   <div class="byline"></div>
+  </div>
+  <div class="cover">
+   <button class="leaf" data-page="261" aria-label="Open printed page 261"><span class="meta">贞丰八年血泪录 <b>261 &nbsp; ↗</b></span><span class="crop"><img src="assets/261.webp" alt="Page 261, with 尚有价无货 marked"><span></span></span></button>
+  </div>
+ </section>
+ <article id="essay"></article>
+</main>
+<footer id="sources">
+ <h2>Sources &amp; edition</h2>
+ <div id="credits"></div>
+ <div class="end"><a href="https://thedaysthatremain.vercel.app/#edition" target="_blank" rel="noopener">Original annotated edition ↗</a><a href="#top">Back to top ↑</a></div>
+</footer>
+<dialog aria-labelledby="viewerTitle">
+ <div class="bar"><span id="viewerTitle"></span><button id="zoom">+</button><button id="close">Close ×</button></div>
+ <div class="canvas"><div class="sheet"><img alt=""><div class="mark"></div></div></div>
+ <div id="focus"></div>
+</dialog>
+<script src="prices.js"></script>
+<script src="essay.js"></script>
+<script src="reader.js"></script>
+</html>
