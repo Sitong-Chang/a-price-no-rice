@@ -9,7 +9,7 @@ const source = (n,key=n) => '<button class="link" data-page="'+n+'" data-key="'+
 const para = pair => '<p>'+t(...pair)+'</p>';
 function ledger(){
  const pos=v=>Math.log10(v)/6*100;
- return '<div class="ledger"><div class="meta">'+t('Yuan per shi · select a row','每石报价（元） · 点击任意一行')+'</div>'+
+ return '<div class="ledger"><div class="meta">'+t('Yuan per dan · select a row','每石报价（元） · 点击任意一行')+'</div>'+
  '<div class="axis"><span>'+t('Year','年份')+'</span><div><i>1</i><i>1k</i><i>1m</i></div><span>'+t('Quoted','原报价')+'</span></div>'+
  prices.map((p,i)=>
   '<button data-i="'+i+'" aria-controls="detail"><span>'+p.year+'</span><span aria-hidden="true" class="plot"><i class="'+(i===4?'bound':i===0||p.display.startsWith('~')?'estimate':'')+'" style="left:'+pos(i===0?4.6:p.value)+'%"></i></span><b>'+p.display.replace('~','≈')+'</b></button>').join('')+
@@ -26,7 +26,7 @@ function select(i){
 const lenses={
  price:[['七十万元','700,000 yuan','报价','r11'],['尚有价无货','No rice to be had','买得到吗？','261']],
  orders:[['五百元左右','Market quote · ≈500','行情 · 约500元','r6'],['规定贬价一百七十元','Fixed rate · 170','征收定价 · 170元','256']],
- measure:[['四十余石','Collected · over 40 shi','征得 · 四十余石','collection'],['持钱欲求升米','Sought · one sheng','求购 · 一升','262']]
+ measure:[['四十余石','Collected · over 40 dan','征得 · 四十余石','collection'],['持钱欲求升米','Sought · one sheng','求购 · 一升','262']]
 };
 function closeReading(c){
  let quote=c.quote;
@@ -86,10 +86,10 @@ const areas={
 const gloss={
  change:['伪政府禁止民间使用“法币”，迫令改用伪“储备券”。','Zhu reports a ban on fabi and a forced switch to reserve notes.'],
  261:['尚有价无货','Even then, a price but no rice'],end:['此情此景，笔之心酸。','It hurts to write this down.'],
- 256:['每石规定贬价一百七十元','Requisition rate · 170 yuan per shi'],
+ 256:['每石规定贬价一百七十元','Requisition rate · 170 yuan per dan'],
  258:['民间食米不准搬运','Civilian transport of rice prohibited'],
  262:['持钱欲求升米，往往难以购到。','Even with money, a sheng was often hard to buy.'],
- collection:['凑集四十余石','Over forty shi collected'],map:['铁路 · 大河 · 小河','Railway · large river · small river'],
+ collection:['凑集四十余石','Over forty dan collected'],map:['铁路 · 大河 · 小河','Railway · large river · small river'],
  235:['逐帙考订成篇','Zhu describes revising his records.']
 };
 let current='261', level=1;
@@ -97,7 +97,7 @@ const pairs={
  r5:['254','change','Currency order','改用储备券'],change:['254','r5','500 yuan','五百元'],
  r6:['256','256','Fixed rate','征收定价'],256:['256','r6','Market price','市场行情'],
  r11:['261','261','After the comma','逗号之后'],261:['261','end','End of entry','段落末尾'],end:['261','r11','Back to price','回到报价'],
- collection:['262','262','One sheng','一升'],262:['262','collection','Over 40 shi','四十余石'],
+ collection:['262','262','One sheng','一升'],262:['262','collection','Over 40 dan','四十余石'],
  map:['258','258','Read the order','看运输限制'],258:['map','map','Map legend','看图例']
 };
 function centerScan(){

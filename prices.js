@@ -6,7 +6,7 @@ const prices = [
     "page": 238,
     "display": "4.6–4.7",
     "quote": "是岁冬，各物价甚贱，尤以米为最下乘，每石不过四元六七角左右。",
-    "en": "Winter; approximately 4.6–4.7 yuan per shi.",
+    "en": "Winter; approximately 4.6–4.7 yuan per dan.",
     "zh": "冬季，每石约4.6—4.7元。"
   },
   {
@@ -36,7 +36,7 @@ const prices = [
     "page": 248,
     "display": "35",
     "quote": "时米价已高涨至三十五元一石。",
-    "en": "35 yuan per shi.",
+    "en": "35 yuan per dan.",
     "zh": "每石35元。"
   },
   {
@@ -56,7 +56,7 @@ const prices = [
     "page": 254,
     "display": "500",
     "quote": "米市价已涨至五百元一石。",
-    "en": "500 yuan per shi. The sentence does not name the currency.",
+    "en": "500 yuan per dan. The sentence does not name the currency.",
     "zh": "每石五百元。这句没有注明币种。"
   },
   {
