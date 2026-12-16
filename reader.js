@@ -1,7 +1,7 @@
 const $ = s => document.querySelector(s);
 const all = s => [...document.querySelectorAll(s)];
 const assets={};
-const asset=n=>assets[n]||'assets/'+n;
+const asset=n=>assets[n]||'./'+n;
 let zh = document.documentElement.lang.startsWith('zh'), selected = 5;
 const t = (en,cn) => zh ? cn : en;
 const label = n => n==='map' ? t('Kunshan transport map · 1934','崑山水陆交通图 · 1934') : t('Printed edition · p. ','刊印本 · 第 ')+ n + t('',' 页');
